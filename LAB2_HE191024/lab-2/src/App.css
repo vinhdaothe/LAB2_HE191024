@@ -1,0 +1,23 @@
+.banner-img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.banner-caption {
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 8px;
+  padding: 12px 20px;
+}
+
+.movie-img {
+  height: 220px;
+  object-fit: contain;
+  background-color: #009fa0;
+  padding: 8px;
+}
+
+@media (max-width: 768px) {
+  .banner-img {
+    height: 250px;
+  }
+}
